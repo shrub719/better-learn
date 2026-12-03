@@ -3,6 +3,10 @@
     "better-learn@shrub719.com": {
       "updates": [
         {
+          "version": "1.5.0",
+          "update_link": "https://github.com/shrub719/better-learn/releases/download/v1.5.0/better-learn.xpi"
+        },
+        {
           "version": "1.4.0",
           "update_link": "https://github.com/shrub719/better-learn/releases/download/v1.4.0/better-learn.xpi"
         },
@@ -14,4 +18,3 @@
     }
   }
 }
-
